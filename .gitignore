@@ -1,0 +1,26 @@
+# Dependencies
+frontend/node_modules/
+__pycache__/
+*.pyc
+
+# Build
+frontend/dist/
+
+# Environment
+.env
+
+# Database
+backend/*.db
+backend/eventmanage.db
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+nohup.out

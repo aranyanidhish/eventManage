@@ -1,0 +1,106 @@
+Software Requirements Specification (SRS)
+AI-Powered Event Booking System
+1. Introduction
+Purpose:
+This document defines the requirements for an Event Booking Web Application with AI-assisted features.
+
+Scope:
+- User authentication
+- Event browsing and booking
+- 3 seating categories (VIP, Premium, General)
+- Payment processing
+- Admin dashboard
+- AI-powered recommendations and analytics
+
+2. Overall Description
+Product Perspective:
+Frontend: React
+Backend: Python (FastAPI/Django)
+Database: PostgreSQL/MySQL
+
+User Classes:
+- Guest
+- Registered User
+- Admin
+- Super Admin
+
+3. System Features
+Authentication:
+- Signup/Login
+- JWT authentication
+
+Event Management:
+- Create/Edit/Delete events
+
+Seating:
+- VIP, Premium, General
+- Availability tracking
+
+Booking:
+- Seat selection
+- Booking confirmation
+
+Payment:
+- Integration with payment gateway
+- Transaction tracking
+
+Admin Dashboard:
+- Manage events
+- View bookings
+- Analytics
+
+4. Functional Requirements
+Users:
+- Register/Login
+- Browse events
+- Book tickets
+
+System:
+- Validate seat availability
+- Generate booking ID
+- Process payments securely
+
+Admin:
+- Manage events and users
+- Track revenue
+
+5. Non-Functional Requirements
+Performance:
+- <2 seconds response time
+
+Security:
+- HTTPS, JWT
+
+Scalability:
+- Microservices architecture
+
+Usability:
+- Mobile responsive UI
+
+6. System Architecture
+Frontend (React) → Backend (Python) → Database → AI Services
+
+7. AI Agents
+Recommendation Agent
+Pricing Agent
+Fraud Detection Agent
+Content Generation Agent
+Analytics Agent
+
+8. Database Design
+Users, Events, Seats, Bookings, Payments tables
+
+9. API Design
+Auth APIs, Event APIs, Booking APIs, Payment APIs
+
+10. Tech Stack
+Frontend: React, Tailwind
+Backend: Python (FastAPI)
+AI: OpenAI / Claude
+
+11. Future Enhancements
+Mobile app
+QR ticket validation
+Real-time seat selection
+AI chatbot
+
